@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Question1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine();
+        int units = sc.nextInt();
+
+        int bill;
+        if (units <= 100) {
+            bill = units * 2;
+        } else if (units <= 200) {
+            bill = 200 + (units - 100) * 3;
+        } else {
+            bill = 500 + (units - 200) * 5;
+        }
+        bill += 50; // fixed charge
+
+        System.out.println("Customer Name: " + name);
+        System.out.println("Units Consumed: " + units);
+        System.out.println("Total Bill: " + bill);
+        sc.close();
+    }
+}
