@@ -14,7 +14,7 @@ public class Question1 {
         } else {
             bill = 500 + (units - 200) * 5;
         }
-        bill += 50; // fixed charge
+        bill += 50; 
 
         System.out.println("Customer Name: " + name);
         System.out.println("Units Consumed: " + units);
